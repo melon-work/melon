@@ -17,7 +17,7 @@ Melon Work 是面向开发与日常工作的 AI 助手，既是编程工具，�
 | [water](https://github.com/melon-work/water) | AI 代理套件，共十一个插件 |
 | [melon-plugins](https://github.com/melon-work/melon-plugins) | 官方插件：帮助内容、Claude Code 集成 |
 
-Rust 后端及其内置插件没有以源码形式公开，它们作为桌面构建的一部分分发。让移动端访问本地宿主的官方插件 Cloud Tunnel 同样不开源，只在 [melon-remote](https://github.com/melon-work/melon-remote) 发布编译好的包；它随桌面构建一起分发，可以在 Melon 的插件市场更新。
+Rust 后端及其内置插件（即 Melon 宿主）没有以源码形式公开，它们作为桌面构建的一部分分发，单独打好的宿主包在 [melon-core](https://github.com/melon-work/melon-core) 发布。让移动端访问本地宿主的官方插件 Cloud Tunnel 同样不开源，只在 [melon-remote](https://github.com/melon-work/melon-remote) 发布编译好的包；它随桌面构建一起分发，可以在 Melon 的插件市场更新。
 
 这些仓库是主开发仓库按标签发布的快照，不带提交历史。
 

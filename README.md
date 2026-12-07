@@ -17,7 +17,7 @@ See [Releases](https://github.com/melon-work/melon/releases).
 | [water](https://github.com/melon-work/water) | The AI agent suite: eleven plugins |
 | [melon-plugins](https://github.com/melon-work/melon-plugins) | Official plugins: help content and the Claude Code integration |
 
-The Rust back end and its built-in plugins are not published as source. They are distributed as part of the desktop builds. Cloud Tunnel, the official plugin that lets the mobile app reach a local host, is not published as source either. Only its compiled packages are released, at [melon-remote](https://github.com/melon-work/melon-remote). It ships with the desktop builds and can be updated from Melon's plugin market.
+The Rust back end and its built-in plugins (the Melon host) are not published as source. They are distributed as part of the desktop builds, and standalone builds of the host are released at [melon-core](https://github.com/melon-work/melon-core). Cloud Tunnel, the official plugin that lets the mobile app reach a local host, is not published as source either. Only its compiled packages are released, at [melon-remote](https://github.com/melon-work/melon-remote). It ships with the desktop builds and can be updated from Melon's plugin market.
 
 These repositories are published as tagged snapshots of the main development repository, without commit history.
 
